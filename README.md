@@ -33,13 +33,6 @@ I design, build and operate software for business workflows. I'm co-founder and 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/cynarax/bridge-by-ganado"><img src="assets/bridge.webp" alt="Ganado Bridge native setup interface, technical preview" width="420"></a>
-<h3>Ganado Bridge</h3>
-<p>Connect an AI client to files and commands on an authorized computer. Checked edits, command output and real exit states through MCP.</p>
-<p><strong>MIT local agent · Managed service in preview</strong></p>
-<p><a href="https://github.com/cynarax/bridge-by-ganado">Source &amp; setup ↗</a> · <a href="https://reliabilitylayer.com/work/ganado-bridge">Product &amp; engineering</a></p>
-</td>
-<td width="50%" valign="top">
 <a href="https://reliabilitylayer.com/work/ganado"><img src="assets/ganado.webp" alt="Ganado public accounting company website" width="420"></a>
 <h3>Ganado</h3>
 <p>The accounting business behind the software. Client work, documents and reporting requirements inform what I build.</p>
@@ -49,13 +42,11 @@ I design, build and operate software for business workflows. I'm co-founder and 
 </tr>
 </table>
 
-<sub>Product screenshots use demonstration data. Bridge's native client is shown as a technical preview. Public product pages do not imply open-source availability.</sub>
+<sub>Product screenshots use demonstration data. Public product pages do not imply open-source availability.</sub>
 
 ## Engineering, grounded in operations
 
 My work spans product design, implementation, deployment and maintenance. I build around explicit inputs, document validation, readable failures and checks against actual outputs — not just a successful demo.
-
-For a public implementation, start with **[Ganado Bridge](https://github.com/cynarax/bridge-by-ganado)**: [agent source](https://github.com/cynarax/bridge-by-ganado/tree/main/agent), [tests](https://github.com/cynarax/bridge-by-ganado/tree/main/tests), [security model](https://github.com/cynarax/bridge-by-ganado/blob/main/SECURITY.md) and [release boundaries](https://github.com/cynarax/bridge-by-ganado/blob/main/RELEASE_STATUS.md).
 
 ## Work with me
 
