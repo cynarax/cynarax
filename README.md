@@ -1,6 +1,6 @@
 # Artem Chagin
 
-I build systems. The largest so far is Ganado, a company in Czechia that does accounting and taxes on its own software. Two parts of it are open to anyone.
+I build software and run Ganado, an accounting and tax services company in Czechia. These are two of its products.
 
 <table>
 <tr>
