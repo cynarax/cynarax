@@ -23,4 +23,4 @@ I build software and run Ganado, an accounting and tax services company in Czech
 
 The people and companies in the pictures are made up.
 
-[artemchagin.com](https://artemchagin.com) &nbsp; [LinkedIn](https://www.linkedin.com/in/artemchagin/) &nbsp; [artem@reliabilitylayer.com](mailto:artem@reliabilitylayer.com)
+[artemchagin.com](https://artemchagin.com) &nbsp; [LinkedIn](https://www.linkedin.com/in/artemchagin/) &nbsp; [a@artemchagin.com](mailto:a@artemchagin.com)
