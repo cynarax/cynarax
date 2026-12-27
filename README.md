@@ -4,9 +4,9 @@
 
 # Artem Chagin
 
-**Financial software. Native macOS applications. AI integrations.**
+**Financial software. Mobile and web apps. AI integrations.**
 
-I design, build and operate software for business workflows. I'm co-founder and CTO of **[Ganado](https://ganado.cz/en/)**, a Czech accounting and tax company — and I build the tools used alongside its client work.
+I design, build and operate software for business workflows. I'm the founder and CTO of **[Ganado](https://ganado.cz/en/)**, a Czech accounting and tax company — and I build the tools used alongside its client work.
 
 **[Reliability Layer](https://reliabilitylayer.com)** brings together my products, engineering work and project enquiries.
 
@@ -17,23 +17,23 @@ I design, build and operate software for business workflows. I'm co-founder and 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://reliabilitylayer.com/work/faktura"><img src="assets/faktura.webp" alt="Ganado Faktura invoice editor with demonstration data" width="420"></a>
-<h3>Ganado Faktura</h3>
-<p>Company details, line items and payment information — brought together in an invoice editor with PDF output.</p>
-<p><strong>Public web application</strong></p>
-<p><a href="https://faktura.ganado.cz/en/">Open Faktura ↗</a> · <a href="https://reliabilitylayer.com/work/faktura">Product &amp; engineering</a></p>
+<a href="https://reliabilitylayer.com/work/ganado-app"><img src="assets/ganado-app.webp" alt="Documents in Ganado App, shown with a demonstration client" width="420"></a>
+<h3>Ganado App</h3>
+<p>One place for a client and their accountant: monthly documents, deadlines, filing confirmations and a chat.</p>
+<p><strong>iPhone, Android and web</strong></p>
+<p><a href="https://app.ganado.cz/demo/?lang=en">Try the demo ↗</a> · <a href="https://reliabilitylayer.com/work/ganado-app">Product &amp; engineering</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://reliabilitylayer.com/work/sable"><img src="assets/sable.webp" alt="Sable reporting interface with synthetic demonstration data" width="420"></a>
-<h3>Sable</h3>
-<p>A native macOS application and CLI for preparing, validating and packaging Czech reporting documents.</p>
-<p><strong>In-house application · Closed source</strong></p>
-<p><a href="https://reliabilitylayer.com/work/sable">Explore Sable ↗</a></p>
+<a href="https://reliabilitylayer.com/work/faktura"><img src="assets/faktura.webp" alt="Invoice preview in Ganado Faktura with a demonstration invoice" width="420"></a>
+<h3>Ganado Faktura</h3>
+<p>From a company ID to a finished invoice. Free, and the first one needs no account.</p>
+<p><strong>Public web application</strong></p>
+<p><a href="https://faktura.ganado.cz/en/">Open Faktura ↗</a> · <a href="https://reliabilitylayer.com/work/faktura">Product &amp; engineering</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://reliabilitylayer.com/work/ganado"><img src="assets/ganado.webp" alt="Ganado public accounting company website" width="420"></a>
+<a href="https://reliabilitylayer.com/work/ganado"><img src="assets/ganado.webp" alt="Front page of the Ganado website" width="420"></a>
 <h3>Ganado</h3>
 <p>The accounting business behind the software. Client work, documents and reporting requirements inform what I build.</p>
 <p><strong>Operating company · Czechia</strong></p>
